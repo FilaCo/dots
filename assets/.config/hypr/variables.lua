@@ -59,8 +59,8 @@ return {
     ------------------
 
     -- Workspaces
-    kbMoveWinToWs              = "SUPER + ALT",
-    kbMoveWinToWsGroup         = "CTRL + SUPER + ALT",
+    kbMoveWinToWs              = "SUPER + SHIFT",
+    kbMoveWinToWsGroup         = "CTRL + SUPER + SHIFT",
     kbGoToWs                   = "SUPER",
     kbGoToWsGroup              = "CTRL + SUPER",
     kbNextWs                   = "CTRL + SUPER + Right",

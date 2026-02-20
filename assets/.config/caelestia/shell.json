@@ -1,1 +1,15 @@
-{}
+{
+    "bar": {
+        "clock": {
+            "showDate": false
+        },
+        "tray": {
+            "background": false,
+            "compact": false,
+            "recolour": true
+        },
+        "workspaces": {
+            "shown": 7
+        }
+    }
+}
